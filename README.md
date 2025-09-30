@@ -1,0 +1,3 @@
+This project uses a custom library titled "Irvine32". The beginning of the program gives you 3 options to choose from which are "Basic Typing Test", "Typing Game", and "Show Statistics". Option 1 will give you a paragraph to type, sentence by sentence.
+Correct characters turn green and incorrect characters turn red. There is no option to delete but instead replace the incorrect character by pressing the correct one. Option 2 will give you one word that spawns at the top of the screen and fall to the bottom of the screen
+at a moderate speed. Again, correct characters turn green, incorrect characters turn red, and there is no option to delete but to replace instead. Once the full word is typed, a new one is spawned at a random location on the top of the screen.
